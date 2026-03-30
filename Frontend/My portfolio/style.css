@@ -1,0 +1,172 @@
+/*
+1. HTML Tags - No spl char needed
+2. Class name.- DOT (.) needed
+3. ID name - Hash (#) needed.
+*/
+
+/* ================= GLOBAL ================= */
+
+body{
+  margin: 0;
+  font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+  background: linear-gradient(135deg, #5f72ff, #9b4dff);
+  color: #2c3e50;
+}
+
+/* ================= HEADER ================= */
+
+header {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+  border-top: 8px solid #60a5fa;
+  border-left: 8px solid #60a5fa;
+  border-right: 8px solid #60a5fa;
+  text-align: center;
+  padding: 50px 20px 30px;
+  color: #fff;
+  letter-spacing: 0.5px;
+  animation: slideLeft 1.5s ease-out;
+}
+
+/* ================= NAV ================= */
+
+nav {
+  background: rgba(44, 62, 80, 0.9);
+  padding: 12px;
+  border-radius: 14px;
+  animation: slideRight 1.5s ease-out;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style-type: none;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: #ecf0f1;
+  text-decoration: none;
+  margin: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* ================= HOVER ================= */
+
+nav ul li a:hover {
+  color: #38bdf8;
+  font-size: 18px;
+  border: 2px solid #38bdf8;
+  border-radius: 12px;
+  padding: 4px 10px;
+  background: rgba(56, 189, 248, 0.1);
+}
+
+/* ================= TOGGLE BUTTON ================= */
+
+#toggle-theme {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #111827, #1f2933);
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  animation: float 3s infinite;
+}
+
+/* ================= COMMON SECTION ================= */
+
+.style1{
+  background: #ffffff;
+  padding: 3rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  margin-bottom: 40px;
+}
+
+.style1 h2{
+  color: #1d4ed8;
+  border-bottom: 3px solid #60a5fa;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* ================= ADMIN & USER ================= */
+
+#admin-login {
+  display: none;
+}
+
+#user-responses {
+  display: none;
+}
+
+/* ================= DARK THEME ================= */
+
+.dark-theme{
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+}
+
+.dark-theme header{
+  background: linear-gradient(135deg, #020617, #020617);
+  color: #f8fafc;
+  border-top: 8px solid #334155;
+  border-left: 8px solid #334155;
+  border-right: 8px solid #334155;
+}
+
+.dark-theme nav{
+  background: rgba(15, 23, 42, 0.95);
+}
+
+.dark-theme .style1{
+  background: #020617;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+.dark-theme .style1 h2{
+  color: #38bdf8;
+  border-bottom: 3px solid #38bdf8;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-18px);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0px);
+  }
+}
